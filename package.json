@@ -1,0 +1,13 @@
+{
+  "name": "healthy-snacks",
+  "version": "1.0.0",
+  "description": "다이어트 간식 판매 홈페이지",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "json2csv": "^6.0.0"
+  }
+}
